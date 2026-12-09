@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-test/
+*.log
+!test/fixtures/*.log
+receipt.md
+Bootstrap — Antigravity Quota Autopsy.md
+Goals — Antigravity Quota Autopsy.md
+Research — Antigravity Quota Autopsy.md
+Names, Descriptions & Tags — Antigravity Quota Autopsy.md

@@ -1,0 +1,9 @@
+2026-11-27T10:00:00Z I1127 10:00:00.000000    1234 server.go:1] Language server version: 1.5.23
+2026-11-27T10:01:00Z I1127 10:01:00.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x1
+2026-11-27T10:02:00Z I1127 10:02:00.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x2
+2026-11-27T10:03:00Z I1127 10:03:00.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x3
+2026-11-27T10:04:00Z I1127 10:04:00.000000    1234 llm_monitor.go:1] LLM Monitor sir_flash_lite: Trajectory formatted, length: 100
+2026-11-27T10:04:01Z I1127 10:04:01.000000    1234 llm_monitor.go:2] sir_flash_lite: Calling LLM model: MODEL_TIER_FLASH_LITE
+2026-11-27T10:04:02Z I1127 10:04:02.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x4
+2026-11-27T10:04:03Z I1127 10:04:03.000000    1234 runner.go:1] Monitor sir_flash_lite FINISHED: triggered=false, reason="must never appear in output"
+2026-11-27T10:05:00Z I1127 10:05:00.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x5

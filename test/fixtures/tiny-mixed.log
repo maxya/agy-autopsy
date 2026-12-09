@@ -1,0 +1,26 @@
+2026-11-27T09:00:00Z I1127 09:00:00.000000    1234 server.go:1] Language server version: 1.5.18
+2026-11-27T09:00:01Z I1127 09:00:01.000000    1234 server.go:2] initialized with embedded config (3 monitors)
+2026-11-27T09:01:00Z I1127 09:01:00.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x1
+2026-11-27T09:02:00Z I1127 09:02:00.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x2
+2026-11-27T09:03:00Z I1127 09:03:00.000000    1234 llm_monitor.go:1] LLM Monitor sir_flash_lite: Trajectory formatted, length: 1000
+2026-11-27T09:03:01Z I1127 09:03:01.000000    1234 llm_monitor.go:2] sir_flash_lite: Calling LLM model: MODEL_TIER_FLASH_LITE
+2026-11-27T09:03:02Z I1127 09:03:02.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x3
+2026-11-27T09:03:03Z I1127 09:03:03.000000    1234 runner.go:1] Monitor sir_flash_lite FINISHED: triggered=false, reason="must never appear in output"
+2026-11-27T09:04:00Z I1127 09:04:00.000000    1234 llm_monitor.go:1] LLM Monitor sir_flash_lite: Trajectory formatted, length: 2000
+2026-11-27T09:04:01Z I1127 09:04:01.000000    1234 llm_monitor.go:2] sir_flash_lite: Calling LLM model: MODEL_TIER_FLASH_LITE
+2026-11-27T09:04:02Z I1127 09:04:02.000000    1234 llm_monitor.go:3] sir_flash_lite: HTTP 429 RESOURCE_EXHAUSTED
+2026-11-27T09:04:03Z I1127 09:04:03.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x4
+2026-11-27T09:04:04Z I1127 09:04:04.000000    1234 runner.go:1] Monitor sir_flash_lite FINISHED: triggered=false, reason="must never appear in output"
+2026-11-27T09:05:00Z I1127 09:05:00.000000    1234 llm_monitor.go:1] LLM Monitor severe_internal_risks_agy: Trajectory formatted, length: 5000
+2026-11-27T09:05:01Z I1127 09:05:01.000000    1234 llm_monitor.go:2] severe_internal_risks_agy: Calling LLM model: gemini-4-hydrogen-sonar
+2026-11-27T09:05:02Z I1127 09:05:02.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x5
+2026-11-27T09:05:03Z I1127 09:05:03.000000    1234 runner.go:1] Monitor severe_internal_risks_agy FINISHED: triggered=false, reason="must never appear in output"
+2026-11-27T09:06:00Z I1127 09:06:00.000000    1234 llm_monitor.go:1] LLM Monitor severe_internal_risks_agy: Trajectory formatted, length: 6000
+2026-11-27T09:06:01Z I1127 09:06:01.000000    1234 llm_monitor.go:2] severe_internal_risks_agy: Calling LLM model: gemini-4-hydrogen-sonar
+2026-11-27T09:06:02Z I1127 09:06:02.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x6
+2026-11-27T09:06:03Z I1127 09:06:03.000000    1234 runner.go:1] Monitor severe_internal_risks_agy FINISHED: triggered=true, reason="must never appear in output"
+2026-11-27T09:07:00Z I1127 09:07:00.000000    1234 llm_monitor.go:1] LLM Monitor severe_internal_risks_agy: Trajectory formatted, length: 7000
+2026-11-27T09:07:01Z I1127 09:07:01.000000    1234 llm_monitor.go:2] severe_internal_risks_agy: Calling LLM model: gemini-4-hydrogen-sonar
+2026-11-27T09:07:02Z I1127 09:07:02.000000    1234 http_helpers.go:1] URL: https://example.invalid/v1internal:streamGenerateContent?alt=sse Trace: 0x7
+2026-11-27T09:08:00Z I1127 09:08:00.000000    1234 llm_monitor.go:2] generateContent request dispatched without a recognised caller
+2026-11-27T09:09:00Z I1127 09:09:00.000000    1234 chat.go:1] user asked how fast the sir_flash_lite monitor is

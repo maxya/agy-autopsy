@@ -1,0 +1,35 @@
+{
+  "name": "agy-autopsy",
+  "version": "0.1.0",
+  "description": "Forensic quota attribution for Antigravity CLI — conversation vs. sir_flash_lite vs. severe_internal_risks_agy, from local logs only. No credentials, no API calls.",
+  "type": "module",
+  "bin": {
+    "agy-autopsy": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "agy",
+    "gemini",
+    "quota",
+    "cli",
+    "typescript",
+    "developer-tools",
+    "cost-transparency",
+    "ai-agents"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "test": "npm run build && node --test dist-test/test/"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
