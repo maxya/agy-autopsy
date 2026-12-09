@@ -1,6 +1,6 @@
 {
   "name": "agy-autopsy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Forensic quota attribution for Antigravity CLI — conversation vs. sir_flash_lite vs. severe_internal_risks_agy, from local logs only. No credentials, no API calls.",
   "type": "module",
   "bin": {
