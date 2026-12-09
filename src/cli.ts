@@ -12,8 +12,7 @@ import { aggregate, isDrainDetected } from "./aggregate.js";
 import { defaultLogDir, discoverLogFiles } from "./logDiscovery.js";
 import { parseFiles } from "./parser.js";
 import { formatJsonReceipt, formatTextReceipt } from "./receipt.js";
-
-const VERSION = "0.1.0";
+import { VERSION } from "./version.js";
 
 const USAGE = `Usage: agy-autopsy [options] [logdir | logfiles...]
 

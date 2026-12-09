@@ -145,10 +145,16 @@ describe("empty inputs (exit 1)", () => {
 });
 
 describe("CLI surface", () => {
-  it("--version exits 0", async () => {
+  it("--version exits 0 and prints the package.json version", async () => {
     const r = await run(["--version"]);
     assert.equal(r.code, 0);
-    assert.equal(r.stdout.trim(), "agy-autopsy 0.1.0");
+    // Expected version derived from package.json (the publish canonical), not a
+    // literal — a bump only touches package.json + src/version.ts (via
+    // `make version`), and this assertion doubles as their sync gate.
+    const pkg = JSON.parse(await readFile(join(root, "package.json"), "utf8")) as {
+      version: string;
+    };
+    assert.equal(r.stdout.trim(), `agy-autopsy ${pkg.version}`);
   });
 
   it("--help exits 0 with usage", async () => {
